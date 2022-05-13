@@ -2,15 +2,15 @@
 
 ## Table of Contents
 
-- [Can my team/clan join the HeLO-System?](#can-my-team-clan-join-the-helo-system-)
-- [What is an Elo System?](#what-is-an-elo-system-)
-- [What Factors influence the HeLO Score of my Team?](#what-factors-influence-the-helo-score-of-my-team-)
-- [How is the new Score calculated?](#how-is-the-new-score-calculated-)
-- [What exactly are these "Factors"?](#what-exactly-are-these--factors--)
-- [What happens to inactive teams?](#what-happens-to-inactive-teams-)
-- [How can i reactivate my team?](#how-can-i-reactivate-my-team-)
+- [Can my team/clan join the HeLO-System?](#can-my-team-clan-join-the-helo-system)
+- [What is an Elo System?](#what-is-an-elo-system)
+- [What Factors influence the HeLO Score of my Team?](#what-factors-influence-the-helo-score-of-my-team)
+- [How is the new Score calculated?](#how-is-the-new-score-calculated)
+- [What exactly are these "Factors"?](#what-exactly-are-these-factors)
+- [What happens to inactive teams?](#what-happens-to-inactive-teams)
+- [How can i reactivate my team?](#how-can-i-reactivate-my-team)
 - [Archived status](#archived-status)
-- [How often do you update the score board?](#how-often-do-you-update-the-score-board-)
+- [How often do you update the score board?](#how-often-do-you-update-the-score-board)
 
 
 ## Can my team/clan join the HeLO-System?
