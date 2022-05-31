@@ -41,7 +41,7 @@ To summarize, there are three (four) main factors:
 
 ## How is the new Score calculated?
 
-I will skip the whole math part here. The first thing we need to know is the so-called probability of winning, which tells us how likely it is for a team to win against another team. For example, it's more likely for Team A (with a score of 654) to win against Team B (with a score of 512). The higher the difference of scores is the higher is the probability of Team A to win. Probabilities are conventionally between 0 and 1.
+I will skip the whole math part here. The first thing we need to know is the so-called probability of winning, which tells us how likely it is for a team to win against another team. For example, it's more likely for Team A (with a score of 654) to win against Team B (with a score of 512). The higher the difference of scores is the higher is the probability of Team A to win. Probabilities are conventionally between 0 and 1.<br>
 Another thing to know is the result (that's why you have to post your results here). Logically, the maximum number of points that can be achieved in HLL is 5. The number of caps your team holds at the end of the game will be normalized to 5, which results in a number between 0 and 1. All we have to do now is to subtract the probability of winning from the game result. Depending on those two variables the result of that subtraction is greater or less than 0.
 Because large numbers feel better and calculating with integers is easier than calculating with decimals, we scale the result with a factor. They often use a factor of 40 in chess. By adding that result (positive or negative) to the old HeLO Score this leads to the new score (greater or less than the old score). 
 
@@ -58,18 +58,16 @@ Because large numbers feel better and calculating with integers is easier than c
 
 ## What happens to inactive teams?
 
-Teams that play less than three matches in two months receives the inactive status. Their score will disappear from the scoreboard for the time they stay inactive.
+Teams that have played less than three matches in two months receive the _inactive_ status. Their score will disappear from the scoreboard for the time they stay inactive.
 
-## How can i reactivate my team?
+## How can I reactivate my team?
 
 To reactivate your team you have to prove to the community that you are willing to play HLL on a competitive level again, e.g. by showing us your scheduled matches.
 
 ## Archived status
 
-A team with no match within four months or being inactive for three months receives the archived status and hence disappear from the scoreboard. To reactive your team you'll have to playthree placement matches again.
+A team with no match within four months or being inactive for three months receives the archived status and hence disappear from the scoreboard. To reactive your team you'll have to play three placement matches again.
 
 ## How often do you update the score board?
 
-I try to update the score board at least once every week. Mostly, this will happen after the weekends. You maybe recognized my helping elf, the HeLO-Bot. I can imagine to automate this process with his help. If you feel like you must know your score right now, you can type "!score [name_of_your_team*]" in the chat.  But please have in mind, this bot version is a pre-alpha-very-unstable-experimental-testing version. But I think since we all enjoyed some time in HLL this shouldn't be too unfamiliar.
-
-* you have to write it exactly like it's written in the score board, for example: "CoRe" instead of "Core" or "core" 
+We will try to update the score board at least once every week. Mostly, this will happen after the weekends. You maybe recognized my helping elf, the HeLO-Bot. I can imagine to automate this process with his help. If you feel like you must know your score right now, you can type "!score [name_of_your_team]" in the chat.  But please have in mind, this bot version is a pre-alpha-very-unstable-experimental-testing version. But I think since we all enjoyed some time in HLL this shouldn't be too unfamiliar.
